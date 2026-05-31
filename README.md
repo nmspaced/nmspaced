@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi there 👋
 
-<!--
-**nmspaced/nmspaced** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend Engineer focused on building scalable PHP applications and distributed systems.
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🚀 Building production systems with PHP, Symfony and Laravel
+- 🏗 Designing applications using DDD, Clean Architecture and Event-Driven principles
+- ⚡ Passionate about performance optimization, observability and reliability
+- 🔄 Working with distributed databases and asynchronous architectures
+- 📊 Experienced with ClickHouse, analytics pipelines and monitoring systems
+- 🐇 Building resilient integrations using RabbitMQ, retries and circuit breakers
+- 🔍 Interested in search engines, telemetry and developer infrastructure
